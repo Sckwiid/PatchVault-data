@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-05-17T16:41:33Z",
+  "coverage": {
+    "apps_with_depots_percent": 4.7,
+    "apps_with_manifests_percent": 4.7,
+    "manifests_mapped_percent": 30.3
+  },
+  "summary": {
+    "apps_total": 166796,
+    "apps_with_patch_notes": 101552,
+    "apps_with_depots": 7840,
+    "apps_with_manifests": 7839,
+    "depots_total": 7840,
+    "depots_mapped_to_app": 0,
+    "depots_unmapped": 24530,
+    "manifests_total_raw": 151334,
+    "manifests_total_unique": 124886,
+    "manifests_mapped_to_app": 37847,
+    "manifests_unmapped": 87039,
+    "patch_notes_total": 886041,
+    "download_commands_generated": 37847,
+    "rejected_imports": 0,
+    "sensitive_items_blocked": 0
+  }
+}

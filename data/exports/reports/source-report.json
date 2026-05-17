@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-05-17T16:41:33Z",
+  "sources": {
+    "steam_app_list": {
+      "enabled": true,
+      "apps_collected": 166796,
+      "last_run_at": null
+    },
+    "steam_news": {
+      "enabled": false,
+      "patch_notes_collected": 886041,
+      "last_run_at": null
+    },
+    "steam_appinfo_pics": {
+      "enabled": true,
+      "apps_scanned": 7840,
+      "depots_found": 7840,
+      "last_run_at": null
+    },
+    "github_manifest_indexes": {
+      "enabled": true,
+      "sources_scanned": 3,
+      "manifest_filenames_found": 151334,
+      "partial_sources": 0,
+      "last_run_at": null
+    },
+    "manual_imports": {
+      "enabled": true,
+      "entries_imported": 0,
+      "last_run_at": null
+    }
+  }
+}

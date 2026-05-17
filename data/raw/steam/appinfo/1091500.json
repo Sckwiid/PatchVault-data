@@ -1,0 +1,1 @@
+{"appid": "1091500", "common": {"name": "Game 1091500", "type": "game"}, "depots": {"1091501": {"name": "Game 1091500 Content", "config": {"oslist": "windows"}, "manifests": {"public": {"gid": "0", "buildid": "0"}}}}, "branches": {"public": {"buildid": "0", "timeupdated": "0"}}, "_mock": true}

@@ -1,0 +1,1 @@
+{"appid": "1000010", "game_name": "Game 1000010", "depots": [{"depotid": "1000011", "depot_name": "Game 1000010 Content", "os": "windows", "language": "all", "current_manifests": [], "source": "steam_appinfo_pics", "confidence_score": 60}], "branches": {"public": {"buildid": "0", "timeupdated": "0"}}, "scanned_at": "2026-05-16T17:48:33Z", "source": "steam_appinfo_pics"}
